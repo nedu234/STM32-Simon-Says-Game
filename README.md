@@ -22,7 +22,6 @@ The game begins with a Knight Rider-style LED animation and includes separate vi
 
 - STM32F103RB Nucleo development board
 - Solderless Breadboard
-- PSM-297 3.3V power supply
 - 10k Ohm bussed resistor network (4)
 - 270 Ohm isolated resistor network (4)
 - 4-position dipswitch 
