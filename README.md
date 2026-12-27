@@ -52,3 +52,7 @@ The game logic uses arrays to store randomly generated sequences, allowing the p
 ## Project Status
 
 Completed and individually implemented. The game operated as intended on the STM32 development board.
+
+## Project Video 
+
+https://youtube.com/shorts/QZrxarr61Do?si=74QeFCeZ27S-ApGV
