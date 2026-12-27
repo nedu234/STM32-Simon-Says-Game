@@ -55,4 +55,4 @@ Completed and individually implemented. The game operated as intended on the STM
 
 ## Project Video 
 
-https://youtube.com/shorts/QZrxarr61Do?si=74QeFCeZ27S-ApGV
+[https://youtube.com/shorts/QZrxarr61Do?si=74QeFCeZ27S-ApGV](https://youtube.com/shorts/4-Lrxkdb-yk?si=-An8B2L0lImcx_w2)
